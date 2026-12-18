@@ -1,9 +1,11 @@
 # @openrollclient/grid
 
-`npm install @openrollclient/grid`
+`bun add @openrollclient/grid`
 
 Square and hex grid geometry, cell indexing, and bounded pathfinding for
 TypeScript and JavaScript. The package has no runtime dependencies.
+
+Save this example as `route.ts` and run `bun run route.ts`.
 
 ```ts
 import { createGrid, EGridKind, findWeightedPath } from '@openrollclient/grid'
@@ -16,6 +18,7 @@ const route = findWeightedPath(grid, { a: 0, b: 0 }, { a: 3, b: 2 }, {
   maxCost: 20,
   maxExpandedNodes: 200,
 })
+console.log(route)
 ```
 
 Cells use integer `{ a, b }` coordinates for column and row. Hex grids convert
@@ -32,4 +35,4 @@ Apply your own world scale when rendering.
 
 ## Release archive
 
-[Download the built npm archive](https://github.com/OpenRollClient/grid/releases/tag/v0.1.0). Install the downloaded file with `npm install ./openrollclient-grid-0.1.0.tgz`.
+[Download the built package archive](https://github.com/OpenRollClient/grid/releases/tag/v0.1.0). Install the downloaded file with `bun add ./openrollclient-grid-0.1.0.tgz`.
